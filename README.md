@@ -6,12 +6,14 @@ Project #1 · Built in February 2025 · Exploratory Data Analysis (EDA) - Descri
 
 End-to-end data analysis case study analyzing smart fitness device data to uncover user behavior trends and deliver strategic marketing recommendations for Bellabeat, a women-focused health tech company. 
 
+- **Project Period:** November 2024 – February 2026
+- **Project Type:** Independent Analytics Project
+- **Status:** Completed
+- **Primary Tools:** Big Query · SQL · Googlesheets · R · Tableau 
 
 ## 📌 Overview  
 
 This is a data analysis case study completed as part of the Google Data Analytics Professional Certificate. The goal was to analyze smart device fitness data to uncover how users interact with their devices — and translate those insights into actionable marketing recommendations for Bellabeat, a health-focused tech company for women.  
-
-
 
 
 ## 🏢 About Bellabeat  
@@ -19,15 +21,11 @@ This is a data analysis case study completed as part of the Google Data Analytic
 Bellabeat is a high-tech wellness company focused on empowering women through data-driven. It was founded in 2013 by Urška Sršen and Sando Mur. The company develops health-focused smart products that collect data on activity, sleep, stress, and reproductive health — empowering women with knowledge about their own wellness.  
 
 
-
-
 ## 🎯 Business Task
 
 Bellabeat’s ecosystem enables users to better understand their habits and make informed lifestyle decisions. 
 This project analyzes Fitbit smart device usage data to identify trends and behavioral patterns, and use those insights to guide Bellabeat's marketing strategy. 
 Focus: How do daily steps relate to sedentary behavior among smart device users?
-
-
 
 
 ## 📂 Dataset
@@ -41,7 +39,6 @@ Period: March – May 2016
 Participants: 30–33 Fitbit users (via Amazon Mechanical Turk survey)
 
 Files Used: dailyActivity_merged, dailyCalories_merged, dailyIntensities_merged, dailySteps_merged, sleepDay_merged, weightLogInfo_merged
-
 
 
 
@@ -60,11 +57,13 @@ Not specific to Bellabeat’s target audience (women)
 
 ## 🛠️ Tools & Packages
 
-Language: R
-
+Language: 
+- R
 Packages: tidyverse, lubridate, here, skimr, janitor, dplyr, ggplot2
-
-
+- Tableau
+- Googlesheets
+- Big Query
+- SQL
 
 
 ## 🔄 Methodology (Data Analysis Process)
@@ -77,8 +76,6 @@ This project follows the 6-step data analysis framework:
 - Analyze
 - Share
 - Act
-
-
 
 
 ## 🧹 Data Cleaning
@@ -149,7 +146,6 @@ User segmentation:
 
 
 
-
 ## 💡Recommendation
 
 1. Target Sedentary Users (Focus marketing on): 
@@ -190,10 +186,10 @@ By combining behavioral nudges, personalization, and targeted marketing, Bellabe
 
 
 
-
 ## 👤 Author: 
 👤 Prince Owusu Agyare
 
-📧 prince.agyare@gmail.com
+- LinkedIn: https://www.linkedin.com/in/prince-o-agyare-data-bi-reporting-analyst/
+- GitHub: https://github.com/Pri-OA
 
 🔗 https://www.linkedin.com/in/prince-o-agyare-data-bi-reporting-analyst/ 
